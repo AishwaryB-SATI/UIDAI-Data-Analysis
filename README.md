@@ -49,3 +49,12 @@ The project uses aggregate activity exports reported as obtained from UIDAI. Ori
 | `reports/` | Supplemental aggregates, charts, provenance and validation records |
 | `DATA_DICTIONARY.md` | Schema of the supplemental aggregate tables |
 | `requirements.txt` | Python analysis dependencies |
+
+
+## Interactive Aadhaar Activity Atlas
+
+A browser-native dashboard has been added in `docs/` using the recovered, cleaned joint day × geography × age × service aggregates (493,108 rows). It includes the original region and state monthly heatmaps, daily date filtering, comparative reference periods, data quality and CSV downloads. All three totals reconcile against the saved dashboard audit. No server or API keys are needed.
+
+**GitHub Pages:** Enable Settings → Pages → Deploy from a branch → `main` → `/docs` → Save. The site will be available at `https://aishwaryb-sati.github.io/UIDAI-Data-Analysis/` once Pages has completed deployment.
+
+To run locally: `python -m http.server 8000 --directory docs`. The recovered Streamlit source and exact aggregate restoration instructions are in [`dashboard/`](dashboard/README.md). The original notebook and reports above are unchanged. The map is simplified and attributed to DataMeet India via geoBoundaries. Original raw exports are excluded; verify source licensing and coverage for further redistribution.

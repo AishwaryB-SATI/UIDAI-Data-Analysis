@@ -1,0 +1,17 @@
+[
+  {
+    "service": "Enrolment",
+    "retained_rows": 983072,
+    "activity": 5331760
+  },
+  {
+    "service": "Biometric",
+    "retained_rows": 1298262,
+    "activity": 60802739
+  },
+  {
+    "service": "Demographic",
+    "retained_rows": 1598099,
+    "activity": 36597559
+  }
+]
